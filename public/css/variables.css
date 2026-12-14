@@ -1,0 +1,21 @@
+:root {
+  --color-black: #000;
+  --color-white: #fff;
+  --color-gray-900: #333;
+  --color-gray-700: #555;
+  --color-gray-600: #666;
+  --color-gray-200: #e5e5e5;
+  --color-gray-100: #efefef;
+  --color-gray-50: #f0f0f0;
+
+  --font-family-base: "Instrument Sans", sans-serif;
+  --font-family-heading: "Funnel Display", sans-serif;
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-lg: 20px;
+  --font-size-xl: 26px;
+  --font-size-hero: 90px;
+
+  --gradient-hero: linear-gradient(90deg, #ff5500, #ffcc00);
+}
