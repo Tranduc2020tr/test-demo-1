@@ -399,7 +399,7 @@
                   <circle cx="12" cy="7" r="4"></circle>
                 </svg>
               </a>
-              <a href="/search" class="header-icon-link" aria-label="Search">
+              <a href="/search" class="header-icon-link header-icon-search" aria-label="Search">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="24"
@@ -440,6 +440,51 @@
               </a>
             </div>
           </div>
+
+          <details class="mobile-menu">
+            <summary class="header-icon-link mobile-menu-btn" aria-label="Toggle menu">
+              <svg class="icon-burger" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+              <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </summary>
+            <div class="mobile-menu-panel">
+              <form class="mobile-search" action="/search" method="get" role="search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="search" name="q" placeholder="Search articles, pages, or products" />
+              </form>
+
+              <ul class="mobile-menu-list">
+                <li><a href="/shop">Shop</a></li>
+                <li><a href="/computing">Computing</a></li>
+                <li><a href="/smart-tech">Smart Tech</a></li>
+                <li><a href="/about-us">About us</a></li>
+                <li><a href="/brands">Brands</a></li>
+              </ul>
+
+              <div class="mobile-menu-footer">
+                <ul class="mobile-support-links">
+                  <li><a href="/pages/contact">Contact us</a></li>
+                  <li><a href="/pages/help-faqs">Support Hub</a></li>
+                  <li><a href="/policies/shipping-policy">Shipping Policy</a></li>
+                </ul>
+                <p class="open-hours">Open: Mon–Sat 9–5, Sun 10–4</p>
+                <button type="button" class="btn-text">
+                  <span>EN</span>
+                  <span class="separator">/</span>
+                  <span>USD</span>
+                </button>
+              </div>
+            </div>
+          </details>
         </div>
       </div>
     </header>
@@ -1071,7 +1116,7 @@
 
           <div class="section-right">
             <div class="feature-list">
-              <details class="feature-item">
+              <details class="feature-item" open>
                 <summary class="feature-header">
                   <div class="feature-title">
                     <svg
@@ -1122,6 +1167,11 @@
                   </svg>
                 </summary>
                 <div class="feature-body">
+                  <img
+                    src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/imgi_31_Acer-NITRO-Blaze-7-GN771-AI-Driven-Gaming-Brilliance-KSP01_KSP-with-Specs-XL_Crop.jpg?v=1795119210&width=1080"
+                    alt="AI-Driven gaming brilliance"
+                    class="feature-mobile-img"
+                  />
                   <h4>8 Cores / 16 Threads.</h4>
                   <p>
                     Experience blazing-fast performance with the AMD Ryzen™ 7
@@ -1251,6 +1301,11 @@
                   </svg>
                 </summary>
                 <div class="feature-body">
+                  <img
+                    src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/imgi_33_Acer-NITRO-Blaze-7-GN771-Vast-Storage-for-Your-Games-KSP03_Static-KSP-Image-Right-Left-XL.jpg?v=1795119210&width=1443"
+                    alt="Vast storage for your games"
+                    class="feature-mobile-img"
+                  />
                   <h4>Up to 2TB SSD HD.</h4>
                   <p>
                     Keep all your favorite games and media effortlessly with up
@@ -1361,6 +1416,11 @@
                   </svg>
                 </summary>
                 <div class="feature-body">
+                  <img
+                    src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/imgi_37_Acer-NITRO-Blaze-7-GN771-Cutting-Edge-Connectivity-KSP07_Static-KSP-Image-Right-Left-XL_Crop.jpg?v=1795119210&width=950"
+                    alt="Cutting-edge connectivity"
+                    class="feature-mobile-img"
+                  />
                   <h4>Wi-Fi 6E network.</h4>
                   <p>
                     Stay at the forefront with Wi-Fi 6E network solutions for
@@ -1465,6 +1525,11 @@
                   </svg>
                 </summary>
                 <div class="feature-body">
+                  <img
+                    src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/imgi_34_Acer-NITRO-Blaze-7-GN771-Effortless-Seamless-Multitasking-KSP04_Static-KSP-Image-Right-Left-XL_Crop.jpg?v=1795119210&width=950"
+                    alt="Effortless, seamless multitasking"
+                    class="feature-mobile-img"
+                  />
                   <h4>Flawless performance.</h4>
                   <p>
                     Achieve unmatched speed and responsiveness with 16GB of
@@ -2415,6 +2480,546 @@
           <button type="button" aria-label="Select slide 4"></button>
         </div>
       </section>
+
+      <section class="container section-margin media-with-text">
+        <div class="media-text-layout">
+          <div class="media-text-image">
+            <img
+              src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/Nitro-V-16_ANV16-71-Lifestyle-03_Lo.jpg?v=1795119207&width=2400"
+              alt="Gamer wearing a headset behind an Acer Nitro laptop in red and blue lighting."
+            />
+          </div>
+
+          <div class="media-text-content">
+            <h2 class="media-text-title">Next-level power and efficiency.</h2>
+            <p class="media-text-desc">
+              From <em><strong>high-performance</strong></em> laptops to <em><strong>cutting-edge</strong></em> desktop systems.
+            </p>
+            <a class="media-text-btn" href="/collections/computing">
+              <span class="media-text-btn-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <span class="media-text-btn-text">Shop Computing</span>
+              <span class="media-text-btn-arrow">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="container section-margin featured-blog">
+        <div class="section-header">
+          <h2 class="section-title">
+            <a href="/blogs/news-1">Featured blog</a>
+          </h2>
+          <div class="slider-controls">
+            <button type="button" aria-label="Scroll left" disabled>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+            </button>
+            <button type="button" aria-label="Scroll right">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img
+                src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/articles/imgi_15_43bd1259743f44565cc1dd4421e70f95284a73cd-3200x1800-2880_4f610edb-a8f5-4912-9f45-176c27b3f858.jpg?v=1795119219&width=2880"
+                alt="Polar Vantage V3: The Ultimate Biosensing Sports Watch for Hybrid Athletes"
+              />
+            </div>
+            <div class="blog-card-detail">
+              <div>
+                <h3 class="blog-card-title">
+                  <a href="/blogs/news-1/polar-vantage-v3-review-the-ultimate-biosensing-sports-watch-for-hybrid-athletes">
+                    Polar Vantage V3: The Ultimate Biosensing Sports Watch for Hybrid Athletes
+                  </a>
+                </h3>
+                <p class="blog-card-excerpt">
+                  An uncompromising, ruggedly beautiful workhorse built for dedicated athletes who require elite metrics.
+                </p>
+              </div>
+              <div class="blog-card-date">
+                <time datetime="2026-11-19T20:13:38Z">November 19, 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img
+                src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/articles/imgi_4_luxury-home-audio-landing-page-image_6af3fac9-742a-4637-af13-df9bed8848d5.jpg?v=1795119218&width=2000"
+                alt="One Box to Rule Them All: The Meridian G95 All-In-One Audio System Reviewed"
+              />
+            </div>
+            <div class="blog-card-detail">
+              <div>
+                <h3 class="blog-card-title">
+                  <a href="/blogs/news-1/one-box-to-rule-them-all-the-meridian-g95-all-in-one-audio-system-reviewed">
+                    One Box to Rule Them All: The Meridian G95 All-In-One Audio System Reviewed
+                  </a>
+                </h3>
+                <p class="blog-card-excerpt">
+                  The Meridian G95 stands as an absolute masterclass in all-in-one audio design, delivering elite performance without a massive rack of distracting equipment.
+                </p>
+              </div>
+              <div class="blog-card-date">
+                <time datetime="2026-11-19T20:13:37Z">November 19, 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img
+                src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/articles/pexels-soc-nang-d-ng-2150345854-36574296.jpg?v=1795119217&width=5520"
+                alt="Nikon Z9 Review: A Masterclass in Professional Mirrorless Camera Engineering"
+              />
+            </div>
+            <div class="blog-card-detail">
+              <div>
+                <h3 class="blog-card-title">
+                  <a href="/blogs/news-1/nikon-z9-review-a-masterclass-in-professional-mirrorless-camera-engineering">
+                    Nikon Z9 Review: A Masterclass in Professional Mirrorless Camera Engineering
+                  </a>
+                </h3>
+                <p class="blog-card-excerpt">
+                  The Nikon Z9 is a legendary workhorse built for professionals who need elite resolution, speed, and indestructible reliability.
+                </p>
+              </div>
+              <div class="blog-card-date">
+                <time datetime="2026-11-19T20:13:35Z">November 19, 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img
+                src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/articles/Acer-Swift-14-AI-sf14-51_T_-Lifestyle-02_22e668a1-4d14-4476-a789-03e04013c812.jpg?v=1795119215&width=1926"
+                alt="Acer Swift Edge Review: A Formidable Windows Alternative to the MacBook"
+              />
+            </div>
+            <div class="blog-card-detail">
+              <div>
+                <h3 class="blog-card-title">
+                  <a href="/blogs/news-1/acer-swift-edge-review-a-formidable-windows-alternative-to-the-macbook">
+                    Acer Swift Edge Review: A Formidable Windows Alternative to the MacBook
+                  </a>
+                </h3>
+                <p class="blog-card-excerpt">
+                  With its clean aesthetic and generous port selection, this laptop positions itself as an excellent productivity tool.
+                </p>
+              </div>
+              <div class="blog-card-date">
+                <time datetime="2026-11-19T20:13:34Z">November 19, 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img
+                src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/articles/imgi_140_Canada_Rebuilt_from_the_ground_up_44acca96-100b-490a-99fe-81c6833d73a2.jpg?v=1795119214&width=1500"
+                alt="Ecobee SmartThermostat with voice control reviewed"
+              />
+            </div>
+            <div class="blog-card-detail">
+              <div>
+                <h3 class="blog-card-title">
+                  <a href="/blogs/news-1/ecobee-smartthermostat-with-voice-control-reviewed">
+                    Ecobee SmartThermostat with voice control reviewed
+                  </a>
+                </h3>
+                <p class="blog-card-excerpt">
+                  It pairs a premium design with broad cross-platform compatibility and genuine utility savings.
+                </p>
+              </div>
+              <div class="blog-card-date">
+                <time datetime="2026-11-19T20:13:33Z">November 19, 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img
+                src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/articles/imgi_454_Canada_Radar_Technology_043548ad-ae6d-41c5-8028-32c20671f011.jpg?v=1795119213&width=1500"
+                alt="Is the Ecobee3 Lite the ultimate smart thermostat for your home?"
+              />
+            </div>
+            <div class="blog-card-detail">
+              <div>
+                <h3 class="blog-card-title">
+                  <a href="/blogs/news-1/is-the-ecobee3-lite-the-ultimate-smart-thermostat-for-rour-home">
+                    Is the Ecobee3 Lite the ultimate smart thermostat for your home?
+                  </a>
+                </h3>
+                <p class="blog-card-excerpt">
+                  The Ecobee3 Lite is highly compelling for anyone shopping for a modern smart thermostat.
+                </p>
+              </div>
+              <div class="blog-card-date">
+                <time datetime="2026-11-19T20:13:31Z">November 19, 2026</time>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section-margin social-section">
+        <h2 class="section-title">Get Social @Multiply</h2>
+
+        <div class="social-grid">
+          <a class="social-card" href="https://www.instagram.com/shopify/?hl=en">
+            <img
+              src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/imgi_15_4112b780b5de75d2912caabf587b8d0bcfd9e505-3200x1800-2880_c33a5b3e-32e8-4edd-9e4b-4646e1f6c8e9.webp?v=1795119206&width=2880"
+              alt="Rear of a black Polar 360 band showing optical sensors against an aurora-lit sky."
+            />
+            <div class="social-card-text">
+              <div class="social-card-heading">Follow us</div>
+              <div class="social-card-subtitle">@Multiply</div>
+            </div>
+          </a>
+
+          <a class="social-card" href="https://www.instagram.com/shopify/?hl=en">
+            <img
+              src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/imgi_36_Acer-NITRO-Blaze-7-GN771-Compact-and-Lightweight-Design-KSP06_Static-KSP-Image-Right-Left-XL.jpg?v=1795119208&width=1443"
+              alt="Person in a yellow jacket placing a handheld gaming device into a blue backpack."
+            />
+          </a>
+
+          <a class="social-card" href="https://www.instagram.com/shopify/?hl=en">
+            <img
+              src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/imgi_15_cb4c9d622b90140aaf7bd47d96032353be77203b-3200x1800-2880.webp?v=1795119207&width=2880"
+              alt="Three hikers checking a wristwatch on a sunlit woodland path."
+            />
+          </a>
+
+          <a class="social-card" href="https://www.instagram.com/shopify/?hl=en">
+            <img
+              src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/95fb550b8fe781e05a4391ea46d2a001f5664a4a-6400x3600-2880.webp?v=1795119207&width=2880"
+              alt="Person adjusting a black Polar armband sensor beside exercise machines."
+            />
+          </a>
+        </div>
+      </section>
+
+      <section class="container section-margin faq-section">
+        <div class="faq-layout">
+          <div class="faq-left">
+            <h2 class="faq-title">Frequently asked questions</h2>
+            <p class="faq-desc">If you have any other questions, feel free to get in touch.</p>
+            <a class="media-text-btn" href="/pages/contact">
+              <span class="media-text-btn-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.92 7.94"></path>
+                </svg>
+              </span>
+              <span class="media-text-btn-text">Contact us</span>
+              <span class="media-text-btn-arrow">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </a>
+          </div>
+
+          <div class="faq-right">
+            <details class="faq-item">
+              <summary class="faq-question">
+                <strong>What countries do you ship to?</strong>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>We ship to the United States, Canada, Australia, and the UK. For shipping inquiries to other destinations, contact our support team and we'll do our best to help.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <strong>How long will it take to receive my order?</strong>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>We offer standard shipping in 3-5 business days, or choose next-day delivery on any domestic order for an expedited fee. International orders ship based on product type and location, with delivery estimates provided during checkout.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <strong>How do I return a product?</strong>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>Items must be returned within 30 days of receipt. Returns are accepted only if products are unused, unworn, in original condition with all tags attached, and include complete original packaging.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-uses-alt-bg logo-marquee-section">
+        <div class="container logo-marquee-group">
+          <img
+            src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/Acer_BLK.svg?v=1795119205&width=220"
+            alt="Acer logo"
+            style="width: 110px"
+          />
+          <img
+            src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/Ecobee_BLK.svg?v=1795119204&width=280"
+            alt="Ecobee logo"
+            style="width: 140px"
+          />
+          <img
+            src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/LaCie_BLK.svg?v=1795119204&width=190"
+            alt="LaCie logo"
+            style="width: 95px"
+          />
+          <img
+            src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/Meridian_BLK.svg?v=1795119204&width=360"
+            alt="Meridian logo"
+            style="width: 180px"
+          />
+          <img
+            src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/Nikon_BLK.svg?v=1795119204&width=230"
+            alt="Nikon logo"
+            style="width: 115px"
+          />
+          <img
+            src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/Polar_BLK.svg?v=1795119205&width=280"
+            alt="Polar logo"
+            style="width: 140px"
+          />
+        </div>
+      </section>
     </main>
+
+    <footer class="page-footer">
+      <div class="container">
+        <div class="footer-upper">
+          <div class="footer-left">
+            <div>
+              <img
+                src="https://multiply-theme-demo-1-client-c5n90sd1.myshopify.com/cdn/shop/files/MULTIPLY_Wordmark_-_Playground_B_WHT.png?v=1795119198&width=240"
+                alt="Multiply"
+                class="footer-logo"
+              />
+              <p class="footer-desc">
+                This is a demo store by
+                <a href="https://tenfer.studio/" target="_blank"><strong>Tenfer</strong></a>.
+                All product images remain the sole property of the respective brands and are not for re-use on other stores.
+              </p>
+              <div class="footer-socials">
+                <a href="https://facebook.com/shopify" class="footer-social-link">
+                  <svg viewBox="2 2 16 16" width="20" height="20" fill="currentColor" aria-hidden="true">
+                    <path d="M18 10.049C18 5.603 14.419 2 10 2c-4.419 0-8 3.603-8 8.049C2 14.067 4.925 17.396 8.75 18v-5.624H6.719v-2.328h2.03V8.275c0-2.017 1.195-3.132 3.023-3.132.874 0 1.79.158 1.79.158v1.98h-1.009c-.994 0-1.303.621-1.303 1.258v1.51h2.219l-.355 2.326H11.25V18c3.825-.604 6.75-3.933 6.75-7.951Z"></path>
+                  </svg>
+                  <span>Facebook</span>
+                </a>
+                <a href="https://instagram.com/shopify" class="footer-social-link">
+                  <svg width="20" height="20" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+                    <g transform="translate(-642.000000, -295.000000)">
+                      <path d="M666.000048,295 C659.481991,295 658.664686,295.027628 656.104831,295.144427 C653.550311,295.260939 651.805665,295.666687 650.279088,296.260017 C648.700876,296.873258 647.362454,297.693897 646.028128,299.028128 C644.693897,300.362454 643.873258,301.700876 643.260017,303.279088 C642.666687,304.805665 642.260939,306.550311 642.144427,309.104831 C642.027628,311.664686 642,312.481991 642,319.000048 C642,325.518009 642.027628,326.335314 642.144427,328.895169 C642.260939,331.449689 642.666687,333.194335 643.260017,334.720912 C643.873258,336.299124 644.693897,337.637546 646.028128,338.971872 C647.362454,340.306103 648.700876,341.126742 650.279088,341.740079 C651.805665,342.333313 653.550311,342.739061 656.104831,342.855573 C658.664686,342.972372 659.481991,343 666.000048,343 C672.518009,343 673.335314,342.972372 675.895169,342.855573 C678.449689,342.739061 680.194335,342.333313 681.720912,341.740079 C683.299124,341.126742 684.637546,340.306103 685.971872,338.971872 C687.306103,337.637546 688.126742,336.299124 688.740079,334.720912 C689.333313,333.194335 689.739061,331.449689 689.855573,328.895169 C689.972372,326.335314 690,325.518009 690,319.000048 C690,312.481991 689.972372,311.664686 689.855573,309.104831 C689.739061,306.550311 689.333313,304.805665 688.740079,303.279088 C688.126742,301.700876 687.306103,300.362454 685.971872,299.028128 C684.637546,297.693897 683.299124,296.873258 681.720912,296.260017 C680.194335,295.666687 678.449689,295.260939 675.895169,295.144427 C673.335314,295.027628 672.518009,295 666.000048,295 Z M666.000048,299.324317 C672.40826,299.324317 673.167356,299.348801 675.69806,299.464266 C678.038036,299.570966 679.308818,299.961946 680.154513,300.290621 C681.274771,300.725997 682.074262,301.246066 682.91405,302.08595 C683.753934,302.925738 684.274003,303.725229 684.709379,304.845487 C685.038054,305.691182 685.429034,306.961964 685.535734,309.30194 C685.651199,311.832644 685.675683,312.59174 685.675683,319.000048 C685.675683,325.40826 685.651199,326.167356 685.535734,328.69806 C685.429034,331.038036 685.038054,332.308818 684.709379,333.154513 C684.274003,334.274771 683.753934,335.074262 682.91405,335.91405 C682.074262,336.753934 681.274771,337.274003 680.154513,337.709379 C679.308818,338.038054 678.038036,338.429034 675.69806,338.535734 C673.167737,338.651199 672.408736,338.675683 666.000048,338.675683 C659.591264,338.675683 658.832358,338.651199 656.30194,338.535734 C653.961964,338.429034 652.691182,338.038054 651.845487,337.709379 C650.725229,337.274003 649.925738,336.753934 649.08595,335.91405 C648.246161,335.074262 647.725997,334.274771 647.290621,333.154513 C646.961946,332.308818 646.570966,331.038036 646.464266,328.69806 C646.348801,326.167356 646.324317,325.40826 646.324317,319.000048 C646.324317,312.59174 646.348801,311.832644 646.464266,309.30194 C646.570966,306.961964 646.961946,305.691182 647.290621,304.845487 C647.725997,303.725229 648.246066,302.925738 649.08595,302.08595 C649.925738,301.246066 650.725229,300.725997 651.845487,300.290621 C652.691182,299.961946 653.961964,299.570966 656.30194,299.464266 C658.832644,299.348801 659.59174,299.324317 666.000048,299.324317 Z M666.000048,306.675683 C659.193424,306.675683 653.675683,312.193424 653.675683,319.000048 C653.675683,325.806576 659.193424,331.324317 666.000048,331.324317 C672.806576,331.324317 678.324317,325.806576 678.324317,319.000048 C678.324317,312.193424 672.806576,306.675683 666.000048,306.675683 Z M666.000048,327 C661.581701,327 658,323.418299 658,319.000048 C658,314.581701 661.581701,311 666.000048,311 C670.418299,311 674,314.581701 674,319.000048 C674,323.418299 670.418299,327 666.000048,327 Z M681.691284,306.188768 C681.691284,307.779365 680.401829,309.068724 678.811232,309.068724 C677.22073,309.068724 675.931276,307.779365 675.931276,306.188768 C675.931276,304.598171 677.22073,303.308716 678.811232,303.308716 C680.401829,303.308716 681.691284,304.598171 681.691284,306.188768 Z"></path>
+                    </g>
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+                <a href="https://linkedin.com/company/shopify" class="footer-social-link">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                    <path d="M12.083 1h-8.166a2.917 2.917 0 0 0-2.917 2.917v8.166a2.917 2.917 0 0 0 2.917 2.917h8.166a2.917 2.917 0 0 0 2.917-2.917v-8.166a2.917 2.917 0 0 0-2.917-2.917m-6.416 11.083h-1.75v-6.416h1.75zm-.875-7.156c-.564 0-1.021-.46-1.021-1.029 0-.568.457-1.029 1.02-1.029.564 0 1.021.46 1.021 1.029 0 .568-.456 1.029-1.02 1.029m7.875 7.156h-1.75v-3.269c0-1.964-2.334-1.816-2.334 0v3.27h-1.75v-6.417h1.75v1.03c.815-1.51 4.084-1.62 4.084 1.444z"></path>
+                  </svg>
+                  <span>Linkedin</span>
+                </a>
+                <a href="https://youtube.com/c/shopify" class="footer-social-link">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M14.857 5s-.137-.972-.557-1.399c-.533-.561-1.13-.565-1.403-.597-1.957-.144-4.898-.144-4.898-.144h-.005s-2.939 0-4.897.144c-.274.033-.87.035-1.403.597-.42.427-.555 1.399-.555 1.399s-.139 1.14-.139 2.283v1.068c0 1.14.14 2.283.14 2.283s.136.972.554 1.4c.533.56 1.233.543 1.545.602 1.121.108 4.761.14 4.761.14s2.943-.005 4.9-.146c.275-.032.87-.035 1.403-.597.421-.427.558-1.4.558-1.4s.139-1.14.139-2.283v-1.068a22 22 0 0 0-.142-2.283zm-8.308 4.648v-3.963l3.782 1.988z"></path>
+                  </svg>
+                  <span>Youtube</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="footer-newsletter">
+              <h3 class="footer-newsletter-title">Our newsletter</h3>
+              <p class="footer-newsletter-desc">Sign up for the latest tech news and more.</p>
+              <form class="footer-form" action="#" method="post">
+                <div class="footer-input-wrap">
+                  <input type="email" placeholder="Email address" required />
+                  <button type="submit" aria-label="Sign up">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </button>
+                </div>
+                <p class="footer-newsletter-note">
+                  * I agree to receive emails about exclusive offers, new products, and events.
+                </p>
+              </form>
+            </div>
+          </div>
+
+          <div class="footer-right">
+            <div class="footer-menu">
+              <details class="footer-accordion">
+                <summary class="footer-accordion-title">
+                  <strong>Shop</strong>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </summary>
+                <ul class="footer-accordion-list">
+                  <li><a href="/collections/computing">Computing</a></li>
+                  <li><a href="/collections/smart-tech">Smart Tech</a></li>
+                  <li><a href="/collections/home-audio">Home Audio</a></li>
+                  <li><a href="/collections/digital-cameras">Digital Cameras</a></li>
+                  <li><a href="/collections/sport-optics">Sport Optics</a></li>
+                </ul>
+              </details>
+
+              <details class="footer-accordion">
+                <summary class="footer-accordion-title">
+                  <strong>About Us</strong>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </summary>
+                <ul class="footer-accordion-list">
+                  <li><a href="/pages/about-us">Our Story</a></li>
+                  <li><a href="/blogs/news-1">Blog</a></li>
+                  <li><a href="/pages/help-faqs">FAQs</a></li>
+                </ul>
+              </details>
+
+              <details class="footer-accordion">
+                <summary class="footer-accordion-title">
+                  <strong>Support</strong>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </summary>
+                <ul class="footer-accordion-list">
+                  <li><a href="/pages/help-faqs">FAQs</a></li>
+                  <li><a href="/policies/shipping-policy">Shipping Policy</a></li>
+                  <li><a href="/policies/privacy-policy">Privacy Policy</a></li>
+                  <li><a href="/policies/refund-policy">Returns</a></li>
+                  <li><a href="/pages/contact">Contact us</a></li>
+                </ul>
+              </details>
+
+              <details class="footer-accordion">
+                <summary class="footer-accordion-title">
+                  <strong>Presets</strong>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </summary>
+                <ul class="footer-accordion-list">
+                  <li><a href="https://themes.shopify.com/themes/multiply">Multiply</a></li>
+                  <li><a href="https://themes.shopify.com/themes/multiply">Myriad</a></li>
+                  <li><a href="https://themes.shopify.com/themes/multiply">Acclaim</a></li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="footer-bottom-controls">
+              <button type="button" class="footer-locale-btn">
+                <span>EN</span><span>/</span><span>USD</span>
+              </button>
+
+              <div class="footer-payments">
+                <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-label="Visa">
+                  <rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07" fill="none"></rect>
+                  <path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#142FBD"></path>
+                  <path d="M35 1C36.1 1 37 1.9 37 3V21C37 22.1 36.1 23 35 23H3C1.9 23 1 22.1 1 21V3C1 1.9 1.9 1 3 1H35Z" fill="#1532CB"></path>
+                  <path d="M29.5944 10.2167H29.2778C28.8556 11.2722 28.5389 11.8 28.2222 13.3833H30.2278C29.9111 11.8 29.9111 11.0611 29.5944 10.2167ZM32.6556 16.4444H30.8611C30.7556 16.4444 30.7556 16.4444 30.65 16.3389L30.4389 15.3889L30.3333 15.1778H27.8C27.6944 15.1778 27.5889 15.1778 27.5889 15.3889L27.2722 16.3389C27.2722 16.4444 27.1667 16.4444 27.1667 16.4444H24.95L25.1611 15.9167L28.2222 8.73889C28.2222 8.21111 28.5389 8 29.0667 8H30.65C30.7556 8 30.8611 8 30.8611 8.21111L32.3389 15.0722C32.4444 15.4944 32.55 15.8111 32.55 16.2333C32.6556 16.3389 32.6556 16.3389 32.6556 16.4444ZM18.5111 16.1278L18.9333 14.2278C19.0389 14.2278 19.1444 14.3333 19.1444 14.3333C19.8833 14.65 20.6222 14.8611 21.3611 14.7556C21.5722 14.7556 21.8889 14.65 22.1 14.5444C22.6278 14.3333 22.6278 13.8056 22.2056 13.3833C21.9944 13.1722 21.6778 13.0667 21.3611 12.8556C20.9389 12.6444 20.5167 12.4333 20.2 12.1167C18.9333 11.0611 19.3556 9.58333 20.0944 8.84444C20.7278 8.42222 21.0444 8 21.8889 8C23.1556 8 24.5278 8 25.1611 8.21111H25.2667C25.1611 8.84444 25.0556 9.37222 24.8444 10.0056C24.3167 9.79444 23.7889 9.58333 23.2611 9.58333C22.9444 9.58333 22.6278 9.58333 22.3111 9.68889C22.1 9.68889 21.9944 9.79444 21.8889 9.9C21.6778 10.1111 21.6778 10.4278 21.8889 10.6389L22.4167 11.0611C22.8389 11.2722 23.2611 11.4833 23.5778 11.6944C24.1056 12.0111 24.6333 12.5389 24.7389 13.1722C24.95 14.1222 24.6333 14.9667 23.7889 15.6C23.2611 16.0222 23.05 16.2333 22.3111 16.2333C20.8333 16.2333 19.6722 16.3389 18.7222 16.0222C18.6167 16.2333 18.6167 16.2333 18.5111 16.1278ZM14.8167 16.4444C14.9222 15.7056 14.9222 15.7056 15.0278 15.3889C15.5556 13.0667 16.0833 10.6389 16.5056 8.31667C16.6111 8.10556 16.6111 8 16.8222 8H18.7222C18.5111 9.26667 18.3 10.2167 17.9833 11.3778C17.6667 12.9611 17.35 14.5444 16.9278 16.1278C16.9278 16.3389 16.8222 16.3389 16.6111 16.3389L14.8167 16.4444ZM5 8.21111C5 8.10556 5.21111 8 5.31667 8H8.90556C9.43333 8 9.85556 8.31667 9.96111 8.84444L10.9111 13.4889C10.9111 13.5944 10.9111 13.5944 11.0167 13.7C11.0167 13.5944 11.1222 13.5944 11.1222 13.5944L13.3389 8.21111C13.2333 8.10556 13.3389 8 13.4444 8H15.6611C15.6611 8.10556 15.6611 8.10556 15.5556 8.21111L12.2833 15.9167C12.1778 16.1278 12.1778 16.2333 12.0722 16.3389C11.9667 16.4444 11.7556 16.3389 11.5444 16.3389H9.96111C9.85556 16.3389 9.75 16.3389 9.75 16.1278L8.06111 9.58333C7.85 9.37222 7.53333 9.05556 7.11111 8.95C6.47778 8.63333 5.31667 8.42222 5.10556 8.42222L5 8.21111Z" fill="white"></path>
+                </svg>
+
+                <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-label="Mastercard">
+                  <rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07" fill="none"></rect>
+                  <path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#1C1C1C"></path>
+                  <path d="M35 1C36.1 1 37 1.9 37 3V21C37 22.1 36.1 23 35 23H3C1.9 23 1 22.1 1 21V3C1 1.9 1.9 1 3 1H35Z" fill="#232323"></path>
+                  <path d="M14.6364 19.2727C18.8538 19.2727 22.2727 15.8538 22.2727 11.6364C22.2727 7.41892 18.8538 4 14.6364 4C10.4189 4 7 7.41892 7 11.6364C7 15.8538 10.4189 19.2727 14.6364 19.2727Z" fill="#EB001B"></path>
+                  <path d="M23.3637 19.2727C27.5811 19.2727 31 15.8538 31 11.6364C31 7.41892 27.5811 4 23.3637 4C19.1462 4 15.7273 7.41892 15.7273 11.6364C15.7273 15.8538 19.1462 19.2727 23.3637 19.2727Z" fill="#F79E1B"></path>
+                  <path d="M22.2727 11.6362C22.2727 9.01797 20.9637 6.72706 19 5.41797C17.0364 6.83615 15.7273 9.12706 15.7273 11.6362C15.7273 14.1452 17.0364 16.5452 19 17.8543C20.9637 16.5452 22.2727 14.2543 22.2727 11.6362Z" fill="#FF5F00"></path>
+                </svg>
+
+                <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-label="American Express">
+                  <rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07" fill="none"></rect>
+                  <path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#0071CE"></path>
+                  <path d="M3 0.5H35C36.3348 0.5 37.5 1.58692 37.5 3V21C37.5 22.4239 36.4239 23.5 35 23.5H3C1.66524 23.5 0.5 22.4131 0.5 21V3C0.5 1.57614 1.57614 0.5 3 0.5Z" stroke="black" stroke-opacity="0.07"></path>
+                  <path d="M25.8662 6.33203V3H31L31.8662 5.5332L32.7334 3H37V14.2002H36.7998L34.8672 16.2656L36.7998 18.3594H37V21.2666H33.5996L31.9336 19.3994L30.2002 21.2666H19.4668V12.666H16L20.2666 3H24.4004L25.8662 6.33203ZM20.5996 20.2656H27V18.5322H22.666V17.3994H26.8662V15.666H22.666V14.5322H27V12.7988H20.5996V20.2656ZM30.5332 16.5322L27 20.2656H29.5996L31.8662 17.8662L34.0664 20.2656H36.7324L33.1992 16.4658L36.7324 12.7988H34.1328L31.8662 15.1992L29.7324 12.7988H27L30.5332 16.5322ZM17.666 11.7324H19.9326L20.5332 10.1992H23.999L24.666 11.7324H26.999L23.666 4.19922H20.999L17.666 11.7324ZM33.5996 4.19922L31.9326 8.86621L30.1992 4.19922H27V11.666H29.0664V6.39941L31 11.666H32.7998L34.7324 6.39941V11.666H36.7324V4.13281L33.5996 4.19922ZM23.2656 8.46582H21.2656L22.2656 5.99902L23.2656 8.46582Z" fill="white"></path>
+                </svg>
+
+                <svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" width="38" height="24" role="img" aria-label="PayPal">
+                  <path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"></path>
+                  <path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"></path>
+                  <path fill="#003087" d="M23.9 8.3c.2-1 0-1.7-.6-2.3-.6-.7-1.7-1-3.1-1h-4.1c-.3 0-.5.2-.6.5L14 15.6c0 .2.1.4.3.4H17l.4-3.4 1.8-2.2 4.7-2.1z"></path>
+                  <path fill="#3086C8" d="M23.9 8.3l-.2.2c-.5 2.8-2.2 3.8-4.6 3.8H18c-.3 0-.5.2-.6.5l-.6 3.9-.2 1c0 .2.1.4.3.4H19c.3 0 .5-.2.5-.4v-.1l.4-2.4v-.1c0-.2.3-.4.5-.4h.3c2.1 0 3.7-.8 4.1-3.2.2-1 .1-1.8-.4-2.4-.1-.5-.3-.7-.5-.8z"></path>
+                  <path fill="#012169" d="M23.3 8.1c-.1-.1-.2-.1-.3-.1-.1 0-.2 0-.3-.1-.3-.1-.7-.1-1.1-.1h-3c-.1 0-.2 0-.2.1-.2.1-.3.2-.3.4l-.7 4.4v.1c0-.3.3-.5.6-.5h1.3c2.5 0 4.1-1 4.6-3.8v-.2c-.1-.1-.3-.2-.5-.2h-.1z"></path>
+                </svg>
+
+                <svg viewBox="0 0 38 24" xmlns="http://www.w3.org/2000/svg" role="img" width="38" height="24" aria-label="Diners Club">
+                  <path opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"></path>
+                  <path fill="#fff" d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32"></path>
+                  <path d="M12 12v3.7c0 .3-.2.3-.5.2-1.9-.8-3-3.3-2.3-5.4.4-1.1 1.2-2 2.3-2.4.4-.2.5-.1.5.2V12zm2 0V8.3c0-.3 0-.3.3-.2 2.1.8 3.2 3.3 2.4 5.4-.4 1.1-1.2 2-2.3 2.4-.4.2-.4.1-.4-.2V12zm7.2-7H13c3.8 0 6.8 3.1 6.8 7s-3 7-6.8 7h8.2c3.8 0 6.8-3.1 6.8-7s-3-7-6.8-7z" fill="#3086C8"></path>
+                </svg>
+
+                <svg viewBox="0 0 38 24" width="38" height="24" role="img" aria-label="Discover" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path fill="#000" opacity=".07" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"></path>
+                  <path d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32z" fill="#fff"></path>
+                  <path d="M3.57 7.16H2v5.5h1.57c.83 0 1.43-.2 1.96-.63.63-.52 1-1.3 1-2.11-.01-1.63-1.22-2.76-2.96-2.76zm1.26 4.14c-.34.3-.77.44-1.47.44h-.29V8.1h.29c.69 0 1.11.12 1.47.44.37.33.59.84.59 1.37 0 .53-.22 1.06-.59 1.39zm2.19-4.14h1.07v5.5H7.02v-5.5zm3.69 2.11c-.64-.24-.83-.4-.83-.69 0-.35.34-.61.8-.61.32 0 .59.13.86.45l.56-.73c-.46-.4-1.01-.61-1.62-.61-.97 0-1.72.68-1.72 1.58 0 .76.35 1.15 1.35 1.51.42.15.63.25.74.31.21.14.32.34.32.57 0 .45-.35.78-.83.78-.51 0-.92-.26-1.17-.73l-.69.67c.49.73 1.09 1.05 1.9 1.05 1.11 0 1.9-.74 1.9-1.81.02-.89-.35-1.29-1.57-1.74zm1.92.65c0 1.62 1.27 2.87 2.9 2.87.46 0 .86-.09 1.34-.32v-1.26c-.43.43-.81.6-1.29.6-1.08 0-1.85-.78-1.85-1.9 0-1.06.79-1.89 1.8-1.89.51 0 .9.18 1.34.62V7.38c-.47-.24-.86-.34-1.32-.34-1.61 0-2.92 1.28-2.92 2.88zm12.76.94l-1.47-3.7h-1.17l2.33 5.64h.58l2.37-5.64h-1.16l-1.48 3.7zm3.13 1.8h3.04v-.93h-1.97v-1.48h1.9v-.93h-1.9V8.1h1.97v-.94h-3.04v5.5zm7.29-3.87c0-1.03-.71-1.62-1.95-1.62h-1.59v5.5h1.07v-2.21h.14l1.48 2.21h1.32l-1.73-2.32c.81-.17 1.26-.72 1.26-1.56zm-2.16.91h-.31V8.03h.33c.67 0 1.03.28 1.03.82 0 .55-.36.85-1.05.85z" fill="#231F20"></path>
+                  <path d="M20.16 12.86a2.931 2.931 0 100-5.862 2.931 2.931 0 000 5.862z" fill="#F89F20"></path>
+                  <path d="M36.57 7.506c0-.1-.07-.15-.18-.15h-.16v.48h.12v-.19l.14.19h.14l-.16-.2c.06-.01.1-.06.1-.13zm-.2.07h-.02v-.13h.02c.06 0 .09.02.09.06 0 .05-.03.07-.09.07z" fill="#231F20"></path>
+                  <path d="M36.41 7.176c-.23 0-.42.19-.42.42 0 .23.19.42.42.42.23 0 .42-.19.42-.42 0-.23-.19-.42-.42-.42zm0 .77c-.18 0-.34-.15-.34-.35 0-.19.15-.35.34-.35.18 0 .33.16.33.35 0 .19-.15.35-.33.35z" fill="#231F20"></path>
+                  <path d="M37 12.984S27.09 19.873 8.976 23h26.023a2 2 0 002-1.984l.024-3.02L37 12.985z" fill="#F48120"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-lower">
+          <div class="footer-copyright">
+            © 2026 <a href="/">Multiply Theme Demo</a> –
+            <a target="_blank" rel="nofollow" href="https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore">Powered by Shopify</a>
+          </div>
+
+          <div class="footer-lower-links">
+            <a href="/policies/privacy-policy">Privacy Policy</a>
+            <a href="/policies/shipping-policy">Shipping Policy</a>
+            <a href="/policies/refund-policy">Returns Policy</a>
+            <a href="/policies/privacy-policy">Privacy policy</a>
+            <a href="/policies/shipping-policy">Shipping policy</a>
+            <a href="/policies/refund-policy">Refund policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
