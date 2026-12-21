@@ -1,0 +1,228 @@
+/* ==========================================================================
+   Slideshow Layout, CSS Fallback & WebGL Liquid Wave Override
+   ========================================================================== */
+
+.slideshow {
+  position: relative;
+  overflow: hidden;
+  background-color: #111;
+  user-select: none;
+  touch-action: pan-y;
+  cursor: crosshair;
+}
+
+/* Fallback poster & gradient (shown when WebGL is unavailable or loading) */
+.slideshow-base-img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.92);
+  z-index: 0;
+}
+
+.wave-fade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 70%;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.9) 0%,
+    rgba(0, 0, 0, 0.5) 35%,
+    rgba(0, 0, 0, 0.18) 70%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+/* WebGL liquid wave canvas (direct child of .slideshow) */
+.slideshow .slideshow-wave-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Slide text & CTA overlay layer */
+.slideshow-slides {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.slideshow-slides > .slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.slideshow-slides > .slide.slide--active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.slideshow-slides > .slide[inert] {
+  pointer-events: none;
+}
+
+/* Original per-slide <img> serves as texture source & fallback data */
+.slideshow-slides .slide-bg {
+  display: none;
+}
+
+.slide-content {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.slide--active .slide-content a,
+.slide--active .slide-content button {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.text-gradient {
+  display: inline-block;
+  color: transparent;
+  background-image: linear-gradient(
+    90deg,
+    var(--aurora-left-from, #ff3900),
+    var(--aurora-right-from, #ffd024),
+    var(--aurora-left-to, #ffaa00),
+    var(--aurora-right-to, #cb5f34)
+  );
+  background-size: 250% 100%;
+  background-position: 0% 50%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: text-gradient-shift 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes text-gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Navigation controls */
+.slideshow-controls {
+  z-index: 5;
+}
+
+.slide-nav {
+  backdrop-filter: blur(4px);
+  transition: backdrop-filter 0.1s ease;
+}
+
+.slide-nav:hover {
+  backdrop-filter: blur(10px);
+}
+
+.slide-nav button {
+  cursor: pointer;
+}
+
+.slideshow .slideshow-play-icon {
+  display: none;
+}
+
+.slideshow.is-paused .slideshow-play-icon {
+  display: block;
+}
+
+.slideshow.is-paused .slideshow-pause-icon {
+  display: none;
+}
+
+/* ==========================================================================
+   WebGL Active State (toggled by slideshow.js after first frame renders)
+   ========================================================================== */
+
+.slideshow--gl {
+  isolation: isolate;
+}
+
+.slideshow--gl .slideshow-base-img,
+.slideshow--gl .wave-fade,
+.slideshow--gl .slide .slide-bg {
+  display: none !important;
+}
+
+.slideshow--gl .slideshow-slides {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.slideshow--gl .slideshow-slides > .slide {
+  position: absolute;
+  inset: 0;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: none !important;
+  background: none !important;
+  pointer-events: none;
+}
+
+.slideshow--gl .slideshow-slides > .slide::before,
+.slideshow--gl .slideshow-slides > .slide::after {
+  display: none !important;
+}
+
+.slideshow--gl .slide .slide-content {
+  opacity: 0;
+  transition: none !important;
+}
+
+.slideshow--gl .slide--active .slide-content a,
+.slideshow--gl .slide--active .slide-content button {
+  pointer-events: auto;
+}
+
+.slideshow--gl .slideshow-controls {
+  z-index: 5;
+}
+
+.slideshow--gl .slide-nav {
+  z-index: 2;
+}
+
+/* During WebGL text ripple, shader draws title/desc; DOM keeps size, semantics & click targets. */
+.slideshow--ink .slide-content .slide-title,
+.slideshow--ink .slide-content .slide-desc,
+.slideshow--ink .slide-content > h2,
+.slideshow--ink .slide-content > p {
+  opacity: 0 !important;
+}
+
+.slideshow--gl[data-text-wave] .slide--active .slide-content :is(.slide-title, .slide-desc, h2, p) {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slideshow .slideshow-slides > .slide,
+  .slideshow .slide-content,
+  .text-gradient {
+    transition: none !important;
+    animation: none !important;
+  }
+}

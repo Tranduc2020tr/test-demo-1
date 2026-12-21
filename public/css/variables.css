@@ -2,20 +2,63 @@
   --color-black: #000;
   --color-white: #fff;
   --color-gray-900: #333;
+  --color-gray-800: #545454;
   --color-gray-700: #555;
   --color-gray-600: #666;
   --color-gray-200: #e5e5e5;
+  --color-gray-150: #eeeeee;
   --color-gray-100: #efefef;
   --color-gray-50: #f0f0f0;
+  --color-dark-surface: #111;
+  --color-accent: #006157;
+
+  --color-white-70: rgba(255, 255, 255, 0.7);
+  --color-white-25: rgba(255, 255, 255, 0.25);
+  --color-black-25: rgba(0, 0, 0, 0.25);
+  --color-black-20: rgba(0, 0, 0, 0.2);
+  --color-black-10: rgba(0, 0, 0, 0.1);
+
+  --bs-white: var(--color-white);
+  --bs-body-color: var(--color-black);
+  --bs-heading-color: inherit;
 
   --font-family-base: "Instrument Sans", sans-serif;
   --font-family-heading: "Funnel Display", sans-serif;
+  --font-size-2xs: 11.2px;
   --font-size-xs: 12px;
   --font-size-sm: 13px;
   --font-size-base: 14px;
+  --font-size-md: 16px;
   --font-size-lg: 20px;
   --font-size-xl: 26px;
+  --font-size-h2: 45px;
+  --font-size-display-sm: 51px;
+  --font-size-display-md: 64px;
+  --font-size-display-lg: 72px;
   --font-size-hero: 90px;
+  --line-height-2xs: 15.68px;
+  --line-height-md: 22.4px;
+  --letter-spacing-heading: -0.02em;
+
+  --container-max-width: 1640px;
+  --spacing-section: 104px;
+  --spacing-section-tablet: 80px;
+  --spacing-section-mobile: 60px;
+  --radius-card: 12px;
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+
+  --btn-mobile-line-height: 15.4px;
+  --btn-mobile-lg-py: 11.5px;
+  --btn-mobile-lg-px: 25.5px;
+  --btn-mobile-md-py: 10.5px;
+  --btn-mobile-md-px: 24.5px;
+  --nav-arrow-pad-start: 9.6px 6.4px 9.6px 12px;
+  --nav-arrow-pad-mid: 9.6px 6.4px;
+  --nav-arrow-pad-end: 9.6px 12px 9.6px 6.4px;
+  --nav-arrow-pad-start-sm: 8.4px 5.6px 8.4px 10.5px;
+  --nav-arrow-pad-mid-sm: 8.4px 5.6px;
+  --nav-arrow-pad-end-sm: 8.4px 10.5px 8.4px 5.6px;
 
   --gradient-hero: linear-gradient(90deg, #ff5500, #ffcc00);
 }
