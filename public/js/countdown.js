@@ -18,7 +18,7 @@ function countdown() {
     });
   };
 
-  updateClock(); // Chạy ngay khi tải trang để không bị giật số cũ
+  updateClock();
   setInterval(updateClock, 1000);
 }
 
